@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meu Site</title>
+  <style>
+    body {
+      font-family: "Segoe UI", sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f0f7f7;
+      color: #2f3e46;
+    }
+    header {
+      background: #52796f;
+      color: white;
+      padding: 1.5rem;
+      text-align: center;
+    }
+    section {
+      padding: 2rem;
+    }
+    footer {
+      background: #354f52;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+    .card {
+      background: #ffffff;
+      padding: 1.5rem;
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      max-width: 650px;
+      margin: auto;
+      border-left: 6px solid #84a98c;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Bem-vindo ao Meu Site</h1>
+  </header>
+
+  <section>
+    <div class="card">
+      <h2>Sobre</h2>
+      <p>Este é um modelo inicial de site. Você pode editar o texto, cores, layout e adicionar novas seções conforme desejar.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Meu Site</p>
+  </footer>
+</body>
+</html>
